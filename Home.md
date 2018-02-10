@@ -15,7 +15,9 @@ There is already a vast amount of information expressed in biological pathway da
 * [Mapping documentation in progress](https://docs.google.com/document/d/1xKr4sMBMioEYnHFpnFl0lL2gQzpeHX-eY3wT0fyZXEA/edit#).
 
 ## GO2GO-CAM
-Convert gene ontology annotations into GO-CAMs (python). [pombase2go](https://github.com/dustine32/go-pombase)
+Convert gene ontology annotations into GO-CAMs. [pombase2go](https://github.com/dustine32/go-pombase)
+* Python
+* Heavily relies on [ontobio](https://github.com/biolink/ontobio) and [rdflib](https://github.com/RDFLib/rdflib) libraries
 
 ## SynGO
 Convert [SynGO](https://cncr.nl/projects/syngo) models to GO-CAMs (scala). [syngo2lego](https://github.com/geneontology/syngo2lego)
